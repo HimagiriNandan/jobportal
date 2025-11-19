@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Stack+Sans+Notch:wght@200..700&display=swap');
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 20px;
+  text-align: center;
+  width: 100%;
+  z-index: 10;
+  margin: auto;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.dashboard-welcome-msg1{
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  font-family: "Stack Sans Notch", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  color: #1e293b;
+}
+
+@media (max-width: 480px) {
+  .header {
+    padding: 12px;
+  }
+  .dashboard-welcome-msg1 {
+    font-size: 16px;
+  }
+}
